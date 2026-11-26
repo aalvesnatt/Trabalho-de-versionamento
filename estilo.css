@@ -1,0 +1,178 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #25002e, #720080, #e6008d);
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+}
+
+/* CABEÇALHO */
+
+header {
+    padding: 35px 15px;
+    background: rgba(0, 0, 0, 0.25);
+}
+
+header h1 {
+    font-size: 42px;
+    color: #ffb6e6;
+    text-shadow: 0 0 15px #ff00cc;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.principal {
+    padding: 35px 15px;
+}
+
+.principal h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #ffd6f3;
+}
+
+/* CARROSSEL */
+
+.carrossel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.galeria {
+    width: 600px;
+    height: 400px;
+    overflow: hidden;
+    border: 5px solid #ffb6e6;
+    border-radius: 20px;
+    box-shadow: 0 0 25px #ff00cc;
+    background: #35003d;
+}
+
+.foto {
+    display: none;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.foto.ativa {
+    display: block;
+    animation: aparecer 0.5s;
+}
+
+/* ANIMAÇÃO */
+
+@keyframes aparecer {
+    from {
+        opacity: 0.3;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* BOTÕES */
+
+.botao {
+    background: #ff00a8;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #ff66cc;
+    transform: scale(1.15);
+    box-shadow: 0 0 15px #ffffff;
+}
+
+/* INDICADORES */
+
+.indicadores {
+    margin-top: 25px;
+}
+
+.ponto {
+    display: inline-block;
+    width: 13px;
+    height: 13px;
+    margin: 5px;
+    background: #bb78b5;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.ponto.ativo {
+    background: #ffffff;
+    box-shadow: 0 0 10px #ff00cc;
+    transform: scale(1.3);
+}
+
+/* LEGENDA */
+
+.legenda {
+    margin-top: 25px;
+    font-size: 18px;
+    color: #ffe0f5;
+}
+
+/* RODAPÉ */
+
+footer {
+    margin-top: 30px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.3);
+    font-size: 14px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 650px) {
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    .carrossel {
+        gap: 5px;
+    }
+
+    .galeria {
+        width: 75vw;
+        height: 300px;
+    }
+
+    .botao {
+        width: 38px;
+        height: 38px;
+        font-size: 18px;
+    }
+}

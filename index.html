@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Divas Pop</title>
+
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>✨ Divas Pop ✨</h1>
+        <p>Beleza, atitude e muito glamour!</p>
+    </header>
+
+    <main class="principal">
+
+        <h2>Nossas Divas</h2>
+
+        <div class="carrossel">
+
+            <button class="botao anterior" onclick="voltarFoto()">
+                &#10094;
+            </button>
+
+            <div class="galeria">
+
+                <img src="imagens/diva1.jpg"
+                     alt="Diva Pop 1"
+                     class="foto ativa">
+
+                <img src="imagens/diva2.jpg"
+                     alt="Diva Pop 2"
+                     class="foto">
+
+                <img src="imagens/diva3.jpg"
+                     alt="Diva Pop 3"
+                     class="foto">
+
+                <img src="imagens/diva4.jpg"
+                     alt="Diva Pop 4"
+                     class="foto">
+
+            </div>
+
+            <button class="botao proximo" onclick="avancarFoto()">
+                &#10095;
+            </button>
+
+        </div>
+
+        <div class="indicadores">
+            <span class="ponto ativo" onclick="mostrarFoto(0)"></span>
+            <span class="ponto" onclick="mostrarFoto(1)"></span>
+            <span class="ponto" onclick="mostrarFoto(2)"></span>
+            <span class="ponto" onclick="mostrarFoto(3)"></span>
+        </div>
+
+        <p class="legenda">
+            Quatro fotos, quatro estilos, infinitas divas!
+        </p>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Divas Pop | Todos os direitos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
