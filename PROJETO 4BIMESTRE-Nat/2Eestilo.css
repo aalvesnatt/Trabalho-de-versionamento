@@ -1,0 +1,64 @@
+body{ 
+background-color: #fdfde3;
+font-family: 'Crimson Text', serif;
+color: #8b8787; 
+padding: 10px;
+margin: 1;
+
+
+}
+h1{ 
+font-family: 'Crimson Text', serif;
+text-align:center; 
+color: #d48c9a;
+font-size: 2.75em; 
+} 
+h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #d48c9a;
+}
+.principal { 
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: nowrap;
+
+
+ 
+} 
+.preCasamento, .diaNoiva, .cerimonia, .festa, .luaDeMel{ 
+align-items: center; 
+margin: 1%;
+flex: 1;
+text-align: center;
+min-width: 250px;
+} 
+.preCasamento{ 
+flex-grow: 1; 
+} 
+.diaNoiva{ 
+flex-grow: 1; 
+} 
+.cerimonia{ 
+flex-grow: 1; 
+}
+.festa{ 
+flex-grow: 1; 
+}
+.luaDeMel{ 
+flex-grow: 1; 
+}  
+img{ 
+width: auto;
+max-width: 100%;
+width: 275px;
+height: 200px; 
+margin: 1.5%; 
+} 
+a:link, a:visited{ 
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+color: #b17b7b; 
+} 
